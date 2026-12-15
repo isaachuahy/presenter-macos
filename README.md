@@ -1,5 +1,7 @@
 # Presenter
 
+![Presenter Liquid Glass mockup showing Yuji Itadori in Circle, Rounded, and Cutout camera overlays](assets/presenter-cover.webp)
+
 A small macOS menu-bar utility for recording your screen with a live camera overlay and microphone speech in one local movie. Choose **Cutout** to remove your camera background, or use a Circle or Rounded preview.
 
 Presenter uses Apple's Screenshot recorder, AVFoundation, Vision, and Core Image. Camera processing stays on your Mac. There are no external packages, subscriptions, or runtime network services.
